@@ -258,14 +258,6 @@ function InteractiveAnomalyViewer({ image, anomalyMap, regions, globalFake }) {
 }
 
 export default function ResultCard({ result, isAnalyzing, error }) {
-  const [threshold, setThreshold] = useState(0.65);
-
-  useEffect(() => {
-    if (result) {
-      setThreshold(result.threshold || 0.65);
-    }
-  }, [result]);
-
   if (isAnalyzing) {
     return <LoadingState />;
   }
@@ -278,12 +270,13 @@ export default function ResultCard({ result, isAnalyzing, error }) {
     return <EmptyState />;
   }
 
-  const isFake = result.fakeProbability >= threshold * 100;
+  const useThreshold = result.threshold || 0.60;
+  const isFake = result.fakeProbability >= useThreshold * 100;
   const confidence = isFake ? result.fakeProbability : result.realProbability;
   const prediction = isFake ? "FAKE" : "REAL";
   const summary = isFake
-    ? "The uploaded face crossed the adjusted fake-risk threshold; suspicious regions are derived from autoencoder reconstruction error."
-    : "The uploaded face stayed below the adjusted fake-risk threshold and reconstruction residuals are limited.";
+    ? "The uploaded face crossed the tuned fake-risk threshold; suspicious regions are derived from autoencoder reconstruction error."
+    : "The uploaded face stayed below the tuned fake-risk threshold and reconstruction residuals are limited.";
   const forensic = result.forensicAnalysis;
   const regions = forensic?.regions || [];
   const anomalyPercent = forensic ? Math.round(forensic.anomalyScore * 10000) / 100 : 0;
@@ -371,25 +364,6 @@ export default function ResultCard({ result, isAnalyzing, error }) {
           <div className="mt-4 text-4xl font-semibold text-white">{confidence}%</div>
           <ProgressBar value={confidence} danger={isFake} />
 
-          {/* Sensitivity Threshold Slider */}
-          <div className="mt-6 rounded-2xl border border-white/5 bg-slate-950/20 p-4">
-            <div className="flex items-center justify-between text-xs font-medium">
-              <span className="text-slate-400">Sensitivity Threshold</span>
-              <span className="text-neonCyan">{(threshold * 100).toFixed(0)}%</span>
-            </div>
-            <input
-              type="range"
-              min="0.15"
-              max="0.95"
-              step="0.01"
-              value={threshold}
-              onChange={(e) => setThreshold(parseFloat(e.target.value))}
-              className="mt-3 w-full cursor-pointer accent-neonBlue"
-            />
-            <p className="mt-2 text-[10px] leading-relaxed text-slate-500">
-              Decrease threshold to find more fakes (higher recall). Increase threshold to reduce false alarms on real images (higher precision).
-            </p>
-          </div>
 
           <div className="mt-6 grid gap-3">
             <MetricTile label="Real Probability" value={`${result.realProbability}%`} tone="success" />
