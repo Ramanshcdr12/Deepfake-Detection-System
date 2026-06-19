@@ -1,5 +1,6 @@
 import base64
 import json
+import os
 import sys
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -29,7 +30,48 @@ class DeepfakeRequestHandler(BaseHTTPRequestHandler):
             self._send_json(200, {"status": "ok"})
             return
 
-        self._send_json(404, {"error": "Endpoint not found."})
+        static_dir = ROOT_DIR / "frontend" / "dist"
+        rel_path = parsed.path.lstrip("/")
+        if not rel_path or rel_path.endswith("/"):
+            rel_path += "index.html"
+
+        file_path = (static_dir / rel_path).resolve()
+
+        if not str(file_path).startswith(str(static_dir)):
+            self._send_json(403, {"error": "Forbidden"})
+            return
+
+        if not file_path.is_file():
+            file_path = static_dir / "index.html"
+            if not file_path.is_file():
+                self._send_json(404, {"error": "File not found"})
+                return
+
+        mime_types = {
+            ".html": "text/html",
+            ".js": "application/javascript",
+            ".css": "text/css",
+            ".png": "image/png",
+            ".jpg": "image/jpeg",
+            ".jpeg": "image/jpeg",
+            ".svg": "image/svg+xml",
+            ".ico": "image/x-icon",
+            ".json": "application/json",
+            ".txt": "text/plain",
+        }
+        mime_type = mime_types.get(file_path.suffix.lower(), "application/octet-stream")
+
+        try:
+            with open(file_path, "rb") as f:
+                content = f.read()
+            self.send_response(200)
+            self.send_header("Content-Type", mime_type)
+            self.send_header("Content-Length", str(len(content)))
+            self._send_cors_headers()
+            self.end_headers()
+            self.wfile.write(content)
+        except Exception as e:
+            self._send_json(500, {"error": f"Failed to read file: {e}"})
 
     def do_POST(self):
         parsed = urlparse(self.path)
@@ -87,8 +129,8 @@ class DeepfakeRequestHandler(BaseHTTPRequestHandler):
 
 
 def run():
-    host = "127.0.0.1"
-    port = 8000
+    host = "0.0.0.0"
+    port = int(os.environ.get("PORT", 8000))
     server = ThreadingHTTPServer((host, port), DeepfakeRequestHandler)
     print(f"Deepfake API listening on http://{host}:{port}")
     server.serve_forever()

@@ -1,3 +1,13 @@
+---
+title: Deepfake Forensic Analysis Platform
+emoji: 🔍
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # Deepfake Forensic Analysis Platform
 
 An AI-powered deepfake detection and forensic localization system using CNN classification plus a Convolutional Autoencoder for reconstruction-based anomaly maps.

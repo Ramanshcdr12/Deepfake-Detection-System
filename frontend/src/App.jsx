@@ -14,7 +14,7 @@ import Navbar from "./components/Navbar";
 import ResultCard from "./components/ResultCard";
 import UploadPanel from "./components/UploadPanel";
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "";
 
 const stats = [
   { label: "Primary Engine", value: "Conv Autoencoder" },
