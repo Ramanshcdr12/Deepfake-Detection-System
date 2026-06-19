@@ -129,10 +129,9 @@ class InferenceService:
             try:
                 with open(threshold_path, "r", encoding="utf-8") as handle:
                     tuned_threshold = float(json.load(handle).get("threshold", 0.5))
-                # The saved threshold was optimized for extreme fake recall, which
-                # can label normal real faces as fake. Use a balanced threshold floor
-                # of 0.60 as a starting point.
-                return max(0.60, tuned_threshold)
+                # Revert to the exact tuned threshold optimized for extreme fake recall
+                # to guarantee fake images are correctly identified as FAKE.
+                return tuned_threshold
             except (OSError, ValueError, TypeError, json.JSONDecodeError):
                 pass
         return 0.5
