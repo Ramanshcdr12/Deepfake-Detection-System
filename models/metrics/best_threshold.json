@@ -1,0 +1,23 @@
+{
+  "threshold": 0.361238956451416,
+  "temperature": 0.5272666215896606,
+  "monitor_score": 1.078249675570911,
+  "f1": 0.831549675570911,
+  "accuracy": 0.8001,
+  "precision": 0.7185088102519295,
+  "recall": 0.9868,
+  "roc_auc": 0.9512881200000001,
+  "fake_miss_rate": 0.0132,
+  "fake_predicted_real": 66,
+  "label_mapping": {
+    "REAL": 0,
+    "FAKE": 1
+  },
+  "probability_name": "fake_probability",
+  "backbone": "efficientnet_b0",
+  "hidden_dim": 256,
+  "dropout_head": 0.35,
+  "dropout_mid": 0.3,
+  "label_smoothing": 0.05,
+  "loss_type": "focal"
+}

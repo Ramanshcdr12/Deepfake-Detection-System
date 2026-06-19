@@ -1,0 +1,76 @@
+{
+  "epoch": 3,
+  "train_loss": 0.045683149856328965,
+  "val_loss": 0.03712112355232239,
+  "threshold": 0.361238956451416,
+  "temperature": 0.5272666215896606,
+  "train_metrics": {
+    "accuracy": 0.729375,
+    "precision": 0.6544613217986118,
+    "recall": 0.9740493063179958,
+    "f1": 0.7828964521369407,
+    "fake_precision": 0.6544613217986118,
+    "fake_recall": 0.9740493063179958,
+    "fake_f1": 0.7828964521369407,
+    "real_precision": 0.9489043922570503,
+    "real_recall": 0.4837691614066727,
+    "real_f1": 0.640830817213577,
+    "threshold_used": 0.43925026059150696,
+    "confusion_matrix": [
+      [
+        9657,
+        10305
+      ],
+      [
+        520,
+        19518
+      ]
+    ],
+    "true_negative": 9657,
+    "false_positive": 10305,
+    "false_negative": 520,
+    "true_positive": 19518,
+    "real_predicted_fake": 10305,
+    "fake_predicted_real": 520,
+    "false_positive_rate": 0.5162308385933273,
+    "false_negative_rate": 0.025950693682004193,
+    "fake_miss_rate": 0.025950693682004193,
+    "specificity_real": 0.4837691614066727,
+    "roc_auc": 0.9222665918823967
+  },
+  "val_metrics": {
+    "accuracy": 0.8001,
+    "precision": 0.7185088102519295,
+    "recall": 0.9868,
+    "f1": 0.831549675570911,
+    "fake_precision": 0.7185088102519295,
+    "fake_recall": 0.9868,
+    "fake_f1": 0.831549675570911,
+    "real_precision": 0.978933929141398,
+    "real_recall": 0.6134,
+    "real_f1": 0.7542112381654986,
+    "threshold_used": 0.361238956451416,
+    "confusion_matrix": [
+      [
+        3067,
+        1933
+      ],
+      [
+        66,
+        4934
+      ]
+    ],
+    "true_negative": 3067,
+    "false_positive": 1933,
+    "false_negative": 66,
+    "true_positive": 4934,
+    "real_predicted_fake": 1933,
+    "fake_predicted_real": 66,
+    "false_positive_rate": 0.3866,
+    "false_negative_rate": 0.0132,
+    "fake_miss_rate": 0.0132,
+    "specificity_real": 0.6134,
+    "roc_auc": 0.9512881200000001
+  },
+  "fake_predicted_real": 66
+}

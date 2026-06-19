@@ -1,0 +1,76 @@
+{
+  "epoch": 2,
+  "train_loss": 0.05646162404417992,
+  "val_loss": 0.048981142657995226,
+  "threshold": 0.43925026059150696,
+  "temperature": 0.7073123455047607,
+  "train_metrics": {
+    "accuracy": 0.614075,
+    "precision": 0.5659010195898728,
+    "recall": 0.9860272468686062,
+    "f1": 0.7190974433627514,
+    "fake_precision": 0.5659010195898728,
+    "fake_recall": 0.9860272468686062,
+    "fake_f1": 0.7190974433627514,
+    "real_precision": 0.94492525570417,
+    "real_recall": 0.24066930514503282,
+    "real_f1": 0.383629466959473,
+    "threshold_used": 0.4165504574775696,
+    "confusion_matrix": [
+      [
+        4804,
+        15157
+      ],
+      [
+        280,
+        19759
+      ]
+    ],
+    "true_negative": 4804,
+    "false_positive": 15157,
+    "false_negative": 280,
+    "true_positive": 19759,
+    "real_predicted_fake": 15157,
+    "fake_predicted_real": 280,
+    "false_positive_rate": 0.7593306948549672,
+    "false_negative_rate": 0.013972753131393782,
+    "fake_miss_rate": 0.013972753131393782,
+    "specificity_real": 0.24066930514503282,
+    "roc_auc": 0.8693770408061978
+  },
+  "val_metrics": {
+    "accuracy": 0.7158,
+    "precision": 0.640568004168838,
+    "recall": 0.9834,
+    "f1": 0.7757967813190281,
+    "fake_precision": 0.640568004168838,
+    "fake_recall": 0.9834,
+    "fake_f1": 0.7757967813190281,
+    "real_precision": 0.9642857142857143,
+    "real_recall": 0.4482,
+    "real_f1": 0.6119606772255598,
+    "threshold_used": 0.43925026059150696,
+    "confusion_matrix": [
+      [
+        2241,
+        2759
+      ],
+      [
+        83,
+        4917
+      ]
+    ],
+    "true_negative": 2241,
+    "false_positive": 2759,
+    "false_negative": 83,
+    "true_positive": 4917,
+    "real_predicted_fake": 2759,
+    "fake_predicted_real": 83,
+    "false_positive_rate": 0.5518,
+    "false_negative_rate": 0.0166,
+    "fake_miss_rate": 0.0166,
+    "specificity_real": 0.4482,
+    "roc_auc": 0.9069448600000001
+  },
+  "fake_predicted_real": 83
+}

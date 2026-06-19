@@ -1,0 +1,162 @@
+{
+  "summary": {
+    "total_files": 190335,
+    "labeled_files": 190335,
+    "unlabeled_files": 0,
+    "real_count": 95201,
+    "fake_count": 95134,
+    "real_to_fake_ratio": 1.0007,
+    "unique_group_ids": 2,
+    "unlabeled_examples": []
+  },
+  "face_audit": {
+    "sampled_images": 24,
+    "face_detection_success_rate": 1.0,
+    "previews": [
+      {
+        "source": ".\\data\\Dataset\\Validation\\Fake\\fake_7056.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_1_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_29321.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_2_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_59956.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_3_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_54529.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_4_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Test\\Real\\real_2404.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_5_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_42246.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_6_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Real\\real_5367.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_7_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Fake\\fake_8802.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_8_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Real\\real_6842.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_9_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_59235.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_10_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_30195.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_11_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_6271.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_12_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Fake\\fake_15032.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_13_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_50104.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_14_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_6142.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_15_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_38332.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_16_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_67629.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_17_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Real\\real_3639.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_18_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Real\\real_3691.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_19_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Fake\\fake_18794.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_20_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_18985.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_21_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Train\\Fake\\fake_37632.jpg",
+        "label": 0.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_22_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Validation\\Real\\real_12964.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_23_face.png"
+      },
+      {
+        "source": ".\\data\\Dataset\\Test\\Real\\real_1928.jpg",
+        "label": 1.0,
+        "face_detected": true,
+        "preview": "models\\metrics\\dataset_audit\\previews\\sample_24_face.png"
+      }
+    ]
+  }
+}

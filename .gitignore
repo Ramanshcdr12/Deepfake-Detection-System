@@ -1,0 +1,26 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Training data and generated artifacts
+data/Dataset/
+dataset/
+models/metrics/false_*/
+*.log
+
+# Keep only the production classifier weights
+models/weights/best_model_bce.pth
+models/weights/efficientnet_b4_deepfake.pth
+models/weights/autoencoder_*.pth
+
+# Frontend dependencies/build output (the deployed app uses Streamlit)
+frontend/node_modules/
+frontend/dist/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

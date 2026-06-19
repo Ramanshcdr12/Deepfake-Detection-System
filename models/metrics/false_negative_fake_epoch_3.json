@@ -1,0 +1,332 @@
+[
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10213.jpg",
+    "fake_probability": 0.01275765523314476,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4976.jpg",
+    "fake_probability": 0.037176985293626785,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18194.jpg",
+    "fake_probability": 0.06852052360773087,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8166.jpg",
+    "fake_probability": 0.06899487972259521,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10472.jpg",
+    "fake_probability": 0.08063953369855881,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4194.jpg",
+    "fake_probability": 0.08428247272968292,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4769.jpg",
+    "fake_probability": 0.09856367111206055,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11210.jpg",
+    "fake_probability": 0.10499599575996399,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_5265.jpg",
+    "fake_probability": 0.12512926757335663,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10411.jpg",
+    "fake_probability": 0.12944956123828888,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8244.jpg",
+    "fake_probability": 0.1383608877658844,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18707.jpg",
+    "fake_probability": 0.14260980486869812,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_16409.jpg",
+    "fake_probability": 0.15982885658740997,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15664.jpg",
+    "fake_probability": 0.18225474655628204,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10280.jpg",
+    "fake_probability": 0.18755820393562317,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_7490.jpg",
+    "fake_probability": 0.1915414035320282,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_19508.jpg",
+    "fake_probability": 0.19197200238704681,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8920.jpg",
+    "fake_probability": 0.19197200238704681,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18518.jpg",
+    "fake_probability": 0.19428086280822754,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_12481.jpg",
+    "fake_probability": 0.20372682809829712,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14826.jpg",
+    "fake_probability": 0.21273380517959595,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15350.jpg",
+    "fake_probability": 0.22250822186470032,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4297.jpg",
+    "fake_probability": 0.22475923597812653,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14937.jpg",
+    "fake_probability": 0.22832898795604706,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11642.jpg",
+    "fake_probability": 0.23725950717926025,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15606.jpg",
+    "fake_probability": 0.2375948429107666,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11667.jpg",
+    "fake_probability": 0.23978248238563538,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11041.jpg",
+    "fake_probability": 0.24780607223510742,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_19226.jpg",
+    "fake_probability": 0.2500569224357605,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8832.jpg",
+    "fake_probability": 0.25671395659446716,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10892.jpg",
+    "fake_probability": 0.2577756345272064,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18500.jpg",
+    "fake_probability": 0.26366573572158813,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_16123.jpg",
+    "fake_probability": 0.2665524482727051,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8440.jpg",
+    "fake_probability": 0.2676401138305664,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14627.jpg",
+    "fake_probability": 0.27681300044059753,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_19139.jpg",
+    "fake_probability": 0.27932268381118774,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15197.jpg",
+    "fake_probability": 0.28988054394721985,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15518.jpg",
+    "fake_probability": 0.2906436324119568,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10428.jpg",
+    "fake_probability": 0.29775822162628174,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15725.jpg",
+    "fake_probability": 0.30086570978164673,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15349.jpg",
+    "fake_probability": 0.3010605275630951,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_9732.jpg",
+    "fake_probability": 0.30115798115730286,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14345.jpg",
+    "fake_probability": 0.30184057354927063,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_8176.jpg",
+    "fake_probability": 0.30369773507118225,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18020.jpg",
+    "fake_probability": 0.3094065487384796,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14347.jpg",
+    "fake_probability": 0.3116867244243622,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11500.jpg",
+    "fake_probability": 0.3119848370552063,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18791.jpg",
+    "fake_probability": 0.3147744834423065,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_19374.jpg",
+    "fake_probability": 0.3157740533351898,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10769.jpg",
+    "fake_probability": 0.32069653272628784,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18874.jpg",
+    "fake_probability": 0.32160502672195435,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_19443.jpg",
+    "fake_probability": 0.3268805742263794,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11604.jpg",
+    "fake_probability": 0.3271862864494324,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4002.jpg",
+    "fake_probability": 0.32841062545776367,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_7942.jpg",
+    "fake_probability": 0.328819215297699,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_14223.jpg",
+    "fake_probability": 0.3335369825363159,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18197.jpg",
+    "fake_probability": 0.3344639837741852,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15523.jpg",
+    "fake_probability": 0.3359085023403168,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11915.jpg",
+    "fake_probability": 0.33787381649017334,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_4211.jpg",
+    "fake_probability": 0.338184654712677,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_18572.jpg",
+    "fake_probability": 0.3382883071899414,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11263.jpg",
+    "fake_probability": 0.3398447334766388,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_10007.jpg",
+    "fake_probability": 0.3492555320262909,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_17295.jpg",
+    "fake_probability": 0.352736234664917,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_11820.jpg",
+    "fake_probability": 0.35793349146842957,
+    "threshold": 0.361238956451416
+  },
+  {
+    "path": "data\\Dataset\\Validation\\Fake\\fake_15522.jpg",
+    "fake_probability": 0.3583592474460602,
+    "threshold": 0.361238956451416
+  }
+]
