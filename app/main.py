@@ -100,10 +100,10 @@ def load_decision_config():
             with open(threshold_path, "r", encoding="utf-8") as handle:
                 metadata = json.load(handle)
             tuned_threshold = float(metadata.get("threshold", 0.5))
-            return max(0.80, tuned_threshold), float(metadata.get("temperature", 1.0))
+            return max(0.65, tuned_threshold), float(metadata.get("temperature", 1.0))
         except (OSError, ValueError, TypeError, json.JSONDecodeError):
             pass
-    return 0.80, 1.0
+    return 0.65, 1.0
 
 
 @st.cache_resource
