@@ -99,7 +99,7 @@ def load_decision_config():
         try:
             with open(threshold_path, "r", encoding="utf-8") as handle:
                 metadata = json.load(handle)
-            tuned_threshold = float(metadata.get("threshold", 0.5))
+            tuned_threshold = float(metadata.get("threshold", 0.6))
             return tuned_threshold, float(metadata.get("temperature", 1.0))
         except (OSError, ValueError, TypeError, json.JSONDecodeError):
             pass
